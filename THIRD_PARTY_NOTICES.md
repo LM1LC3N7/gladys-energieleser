@@ -58,3 +58,5 @@ the reads come from the sibling integrations
 [gladys-p1-monitor](https://github.com/LM1LC3N7/gladys-p1-monitor) and
 [gladys-zeversolar](https://github.com/LM1LC3N7/gladys-zeversolar), same
 project, Apache-2.0.
+
+energieleser and its logo are trademarks of energieleser. This integration is unofficial and is not affiliated with, endorsed or sponsored by energieleser.

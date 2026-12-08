@@ -40,3 +40,5 @@ Architecture and rules: [CLAUDE.md](CLAUDE.md). Decisions and open points:
 
 Apache-2.0 (see [LICENSE](LICENSE)); the ported logic of energieleser.py is
 under MIT, see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+energieleser and its logo are trademarks of energieleser. This integration is unofficial and is not affiliated with, endorsed or sponsored by energieleser.

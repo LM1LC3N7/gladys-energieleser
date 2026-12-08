@@ -79,3 +79,5 @@ unreachable (a new try after 10 s, doubled up to 5 minutes), wrong answer,
 reader asking to wait (HTTP 429 or 5xx: reads paused from 1 minute to
 6 hours, kept across restarts), index held back. To look at the reader yourself, open
 `http://<address>/v1/data` in a browser on the same network.
+
+energieleser and its logo are trademarks of energieleser. This integration is unofficial and is not affiliated with, endorsed or sponsored by energieleser.

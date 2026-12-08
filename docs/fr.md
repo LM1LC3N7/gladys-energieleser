@@ -87,3 +87,5 @@ injoignable (nouvel essai après 10 s, doublé jusqu'à 5 minutes), réponse
 inattendue, lecteur qui demande d'attendre (HTTP 429 ou 5xx : lectures en
 pause de 1 minute à 6 heures, gardée après un redémarrage), index retenu. Pour regarder le lecteur vous-même, ouvrez
 `http://<adresse>/v1/data` dans un navigateur sur le même réseau.
+
+energieleser et son logo sont des marques d'energieleser. Cette intégration est non officielle, sans lien avec energieleser ni approuvée par energieleser.

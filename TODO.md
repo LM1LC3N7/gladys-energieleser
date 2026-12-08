@@ -109,6 +109,7 @@
   forgets the published states.
 - **No custom User-Agent**, no imitation: Node's own fetch, one GET.
 - **Gladys version**: `>=5.2.0`, like the other energy integrations.
+- 2026-12-08 — Logo: permitted; https://www.energieleser.de redirects to https://stromleser.de, header logo (alt energieleser logo) https://stromleser.de/cdn/shop/files/Energieleser_Logo_1_bb8e7991-a7d1-4ab3-ac37-c8a37a49c4dc.png; no brand terms read; holder read in the footer: © 2026, energieleser.
 
 ## Ideas
 
